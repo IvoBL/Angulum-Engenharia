@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vai construir ou reformar? | Angulum Engenharia Florianópolis</title>
+  <meta name="description" content="Execução de obras, reformas residenciais de alto padrão e gestão de obras em Florianópolis e Grande Florianópolis. Angulum Engenharia e Consultoria.">
+  <meta property="og:title" content="Angulum Engenharia e Consultoria">
+  <meta property="og:description" content="Execução, reformas e gestão de obras em Florianópolis e Grande Florianópolis.">
+  <meta property="og:image" content="assets/frames/desktop/f_0001.webp">
+  <meta name="theme-color" content="#061427">
+  <link rel="icon" href="assets/icone.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/frames/desktop/f_0001.webp" media="(min-width: 761px)">
+  <link rel="stylesheet" href="estilo.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<div class="progresso" aria-hidden="true"></div>
+
+<header class="topo">
+  <a href="#inicio" class="marca" aria-label="Angulum Engenharia e Consultoria">
+    <img src="assets/logo-simbolo.png" alt="" class="marca-logo" width="54" height="34">
+    <span class="marca-nome">ANGULUM<small>ENGENHARIA E CONSULTORIA</small></span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#servicos">Execução de Obras</a>
+    <a href="#processo">Gestão de Obras</a>
+    <a href="#portfolio">Portfólio</a>
+    <a href="#contato">Contato</a>
+    <a class="menu-cta" data-whats target="_blank" rel="noopener" href="https://wa.me/5548996157933"><span class="so-largo">Falar no </span>WhatsApp</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ABERTURA: o vídeo toca com a rolagem -->
+  <section id="inicio" class="cine" style="--altura: 520vh">
+    <div class="cine-palco">
+      <canvas class="cine-canvas" aria-hidden="true"></canvas>
+      <div class="cine-vinheta"></div>
+      <div class="malha" aria-hidden="true"></div>
+
+      <div class="momento ativo" data-de="0" data-ate="0.22">
+        <div class="painel painel--vidro">
+          <p class="sobre-titulo">Execução, reformas e gestão de obras</p>
+          <h1>Vai construir<br>ou reformar?</h1>
+          <p class="apoio">Conte com uma equipe especializada para transformar seu projeto em uma obra bem planejada, executada e acompanhada.</p>
+        </div>
+      </div>
+      <div class="momento momento--direita" data-de="0.30" data-ate="0.70">
+        <div class="painel painel--vidro">
+          <p class="destaque">Seu imóvel.<br>Seu investimento.</p>
+        </div>
+      </div>
+      <div class="momento momento--centro" data-de="0.79" data-ate="1">
+        <div class="painel painel--vidro">
+          <p class="destaque">Nossa responsabilidade.</p>
+          <a class="botao" data-whats target="_blank" rel="noopener" href="https://wa.me/5548996157933">Quero falar sobre minha obra</a>
+        </div>
+      </div>
+
+      <div class="hud" aria-hidden="true">
+        <span class="hud-local">Florianópolis e Grande Florianópolis</span>
+        <span class="hud-regua"><i></i></span>
+        <span class="hud-cena"><b>01</b> / 04</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPROMISSO -->
+  <section class="faixa" aria-labelledby="t-compromisso">
+    <h2 id="t-compromisso" class="so-leitor">Seu imóvel. Seu investimento. Nossa responsabilidade.</h2>
+    <div class="faixa-grade">
+      <article class="painel pilar revelar"><h3>Planejamento</h3><p>Cada etapa da obra precisa ser planejada antes de ser executada.</p></article>
+      <article class="painel pilar revelar"><h3>Acompanhamento</h3><p>Acompanhamento técnico durante a execução da obra.</p></article>
+      <article class="painel pilar revelar"><h3>Controle</h3><p>Mais organização, previsibilidade e controle durante o processo.</p></article>
+    </div>
+  </section>
+
+  <!-- MOMENTO DO CLIENTE -->
+  <section id="momento" class="secao secao--larga">
+    <img class="arte arte--fundo" src="assets/img/fachada.webp" alt="" loading="lazy">
+    <div class="painel painel--cabecalho revelar">
+      <span class="rotulo">01 · Identificação</span>
+      <h2>Você está em qual momento?</h2>
+      <p>Cada obra começa de uma forma diferente. Conte para a Angulum em que momento você está e encontre o suporte necessário para seguir com mais segurança.</p>
+    </div>
+    <div class="cartoes cartoes--4">
+      <a class="painel cartao revelar" href="#contato" data-momento="Quero construir minha casa"><span class="num">01</span><h3>Quero construir minha casa</h3><p>Planejamento e execução para transformar seu projeto em uma obra bem conduzida.</p><span class="seta" aria-hidden="true">→</span></a>
+      <a class="painel cartao revelar" href="#contato" data-momento="Quero reformar meu imóvel"><span class="num">02</span><h3>Quero reformar meu imóvel</h3><p>Reformas residenciais de alto padrão com planejamento, acompanhamento e execução.</p><span class="seta" aria-hidden="true">→</span></a>
+      <a class="painel cartao revelar" href="#contato" data-momento="Já tenho um projeto"><span class="num">03</span><h3>Já tenho um projeto</h3><p>Transformamos o projeto em execução, coordenando as etapas necessárias para tirar os planos do papel.</p><span class="seta" aria-hidden="true">→</span></a>
+      <a class="painel cartao revelar" href="#contato" data-momento="Preciso de gestão de obra"><span class="num">04</span><h3>Preciso de gestão de obra</h3><p>Acompanhamento e coordenação para manter a obra organizada e sob controle.</p><span class="seta" aria-hidden="true">→</span></a>
+    </div>
+    <a class="botao revelar" data-whats target="_blank" rel="noopener" href="https://wa.me/5548996157933">Falar sobre minha obra</a>
+  </section>
+
+  <!-- PROCESSO -->
+  <section id="processo" class="secao">
+    <img class="arte arte--esquerda" src="assets/img/gourmet.webp" alt="" loading="lazy">
+    <div class="secao-grade secao-grade--direita">
+      <div class="painel revelar">
+        <span class="rotulo">02 · Processo</span>
+        <h2>Construir ou reformar não deveria ser uma preocupação constante.</h2>
+        <p>Uma obra envolve decisões, fornecedores, prazos, orçamento, equipes e inúmeras etapas. Quando tudo isso precisa ser administrado sozinho, o processo pode se tornar cansativo e difícil de controlar.</p>
+        <p class="enfase">Você não precisa cuidar de tudo sozinho.</p>
+        <p>A Angulum atua no planejamento, execução e acompanhamento da obra para que você tenha mais segurança durante cada etapa.</p>
+        <ol class="linha-tempo">
+          <li><span>01</span>Projeto</li>
+          <li><span>02</span>Planejamento</li>
+          <li><span>03</span>Execução</li>
+          <li><span>04</span>Acompanhamento</li>
+          <li><span>05</span>Entrega</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="secao secao--larga">
+    <img class="arte arte--fundo" src="assets/img/varanda.webp" alt="" loading="lazy">
+    <div class="painel painel--cabecalho revelar">
+      <span class="rotulo">03 · Serviços</span>
+      <h2>Como podemos ajudar na sua obra?</h2>
+    </div>
+    <div class="servicos">
+      <article class="painel servico revelar"><span class="num">01</span><h3>Execução de Obras</h3><p>Da preparação à execução, com acompanhamento técnico e atenção aos detalhes.</p></article>
+      <article class="painel servico revelar"><span class="num">02</span><h3>Reformas Residenciais</h3><p>Reformas de alto padrão planejadas para respeitar o projeto, o imóvel e as necessidades do cliente.</p></article>
+      <article class="painel servico revelar"><span class="num">03</span><h3>Gestão de Obras</h3><p>Coordenação e acompanhamento das etapas para trazer mais organização e controle ao processo.</p></article>
+      <article class="painel servico revelar"><span class="num">04</span><h3>Engenharia para Investir</h3><p>Suporte técnico para quem deseja construir, reformar ou valorizar um imóvel com planejamento.</p></article>
+    </div>
+  </section>
+
+  <!-- PORTFÓLIO -->
+  <section id="portfolio" class="secao secao--larga">
+    <div class="painel painel--cabecalho revelar">
+      <span class="rotulo">04 · Portfólio</span>
+      <h2>Imagine sua obra pronta.</h2>
+      <p>Projetos reais executados e acompanhados pela Angulum.</p>
+    </div>
+    <div class="galeria">
+      <figure class="obra obra--larga"><img src="assets/obras/projeto-3d.webp" alt="Perspectiva 3D de projeto residencial contemporâneo" loading="lazy" width="640" height="335"><figcaption>Projeto em 3D</figcaption></figure>
+      <figure class="obra"><img src="assets/obras/pedra.webp" alt="Residência com escada e revestimento em pedra" loading="lazy" width="640" height="800"><figcaption>Pedra e madeira</figcaption></figure>
+      <figure class="obra"><img src="assets/obras/mata.webp" alt="Residência com detalhes em madeira e vista para área verde" loading="lazy" width="640" height="800"><figcaption>Vista para o verde</figcaption></figure>
+      <figure class="obra"><img src="assets/obras/mar.webp" alt="Estrutura em balanço com vista para o mar" loading="lazy" width="640" height="853"><figcaption>Vista para o mar</figcaption></figure>
+      <figure class="obra"><img src="assets/obras/beirais.webp" alt="Beirais em balanço com forro de madeira" loading="lazy" width="960" height="1280"><figcaption>Beirais em madeira</figcaption></figure>
+      <figure class="obra"><img src="assets/obras/acompanhamento.webp" alt="Acompanhamento técnico de obra em execução" loading="lazy" width="640" height="853"><figcaption>Acompanhamento técnico</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section id="diferenciais" class="secao">
+    <img class="arte arte--direita" src="assets/img/escada.webp" alt="" loading="lazy">
+    <div class="secao-grade">
+      <div class="painel revelar">
+        <span class="rotulo">05 · Diferenciais</span>
+        <h2>Por que entregar sua obra para a Angulum?</h2>
+        <ul class="lista">
+          <li><span>01</span><strong>Planejamento</strong><p>Antes de executar, organizamos as etapas necessárias para a obra.</p></li>
+          <li><span>02</span><strong>Engenharia</strong><p>Acompanhamento técnico para decisões mais seguras durante a execução.</p></li>
+          <li><span>03</span><strong>Gestão</strong><p>Coordenação das etapas e acompanhamento do andamento da obra.</p></li>
+          <li><span>04</span><strong>Transparência</strong><p>Comunicação clara durante o processo para que o cliente saiba o que está acontecendo.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESPONSÁVEL TÉCNICO -->
+  <section id="responsavel" class="secao">
+    <div class="dupla">
+      <figure class="retrato revelar"><img src="assets/obras/diogo.webp" alt="Eng. Diogo Garcia, responsável técnico da Angulum Engenharia" loading="lazy" width="640" height="853"></figure>
+      <div class="painel revelar">
+        <span class="rotulo">06 · Responsável técnico</span>
+        <h2>Quem vai cuidar da sua obra?</h2>
+        <p class="enfase">Eng. Diogo Garcia</p>
+        <p>Na Angulum, cada obra é acompanhada com atenção aos detalhes, planejamento e responsabilidade técnica.</p>
+        <p>Nosso trabalho é assumir a responsabilidade técnica e acompanhar cada etapa para que o cliente tenha mais segurança durante a execução.</p>
+        <a class="botao" data-whats target="_blank" rel="noopener" href="https://wa.me/5548996157933">Falar sobre minha obra</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATENDIMENTO -->
+  <section id="atendimento" class="secao">
+    <div class="dupla dupla--mapa">
+      <div class="painel revelar">
+        <span class="rotulo">07 · Atendimento</span>
+        <h2>Sua obra está em Florianópolis ou região?</h2>
+        <p>A Angulum Engenharia atende clientes em Florianópolis e na Grande Florianópolis.</p>
+        <dl class="ficha">
+          <div><dt>Localização</dt><dd>Estreito, Florianópolis/SC</dd></div>
+          <div><dt>Região</dt><dd>Florianópolis e Grande Florianópolis</dd></div>
+        </dl>
+      </div>
+      <div class="mapa revelar">
+        <iframe title="Mapa da região do Estreito, em Florianópolis" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-48.60%2C-27.62%2C-48.50%2C-27.55&amp;layer=mapnik"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="secao secao--contato">
+    <img class="arte arte--fundo arte--suave" src="assets/img/ceu.webp" alt="" loading="lazy">
+    <div class="painel painel--form revelar">
+      <span class="rotulo">08 · Contato</span>
+      <h2>Está planejando construir ou reformar?</h2>
+      <p>Conte para a Angulum o que você está planejando. Nossa equipe pode ajudar a transformar seu projeto em uma obra bem planejada, executada e acompanhada.</p>
+      <form class="form" novalidate>
+        <div class="campo">
+          <label for="f-nome">Nome</label>
+          <input id="f-nome" name="nome" autocomplete="name" required>
+        </div>
+        <div class="campo">
+          <label for="f-email">E-mail</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="campo">
+          <label for="f-tel">WhatsApp</label>
+          <input id="f-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" required>
+        </div>
+        <div class="campo">
+          <label for="f-momento">Seu momento</label>
+          <select id="f-momento" name="momento">
+            <option value="">Selecione</option>
+            <option>Quero construir minha casa</option>
+            <option>Quero reformar meu imóvel</option>
+            <option>Já tenho um projeto</option>
+            <option>Preciso de gestão de obra</option>
+          </select>
+        </div>
+        <div class="campo campo--inteiro">
+          <label for="f-msg">O que você está planejando?</label>
+          <textarea id="f-msg" name="mensagem" rows="4"></textarea>
+        </div>
+        <input type="text" name="_honey" class="pote" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="botao campo--inteiro">Enviar</button>
+        <p class="form-status campo--inteiro" role="status" aria-live="polite"></p>
+      </form>
+      <p class="alternativa">Prefere conversar agora? <a data-whats target="_blank" rel="noopener" href="https://wa.me/5548996157933">Falar sobre minha obra no WhatsApp</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="painel rodape-painel">
+    <img src="assets/logo.png" alt="Angulum Engenharia e Consultoria" width="150" height="124" loading="lazy">
+    <div>
+      <span>Estreito, Florianópolis/SC</span>
+      <span>Atendimento na Grande Florianópolis</span>
+    </div>
+    <div>
+      <a data-whats target="_blank" rel="noopener" href="https://wa.me/5548996157933">WhatsApp: (48) 99615-7933</a>
+      <a href="tel:+5548996157933">Ligar: (48) 99615-7933</a>
+      <a href="https://www.instagram.com/angulumengenharia/" target="_blank" rel="noopener">Instagram: @angulumengenharia</a>
+    </div>
+    <p class="direitos">© <span data-ano></span> Angulum Engenharia e Consultoria Ltda.</p>
+  </div>
+</footer>
+
+<a class="whats" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" href="https://wa.me/5548996157933">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3Zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>
+</a>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
