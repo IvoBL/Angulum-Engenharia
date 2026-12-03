@@ -1,92 +1,12 @@
 (() => {
   const S = window.SITE || {};
   const reduzir = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const celular = matchMedia("(max-width: 760px)").matches;
   const limitar = (v) => Math.min(1, Math.max(0, v));
 
   /* ── WhatsApp ── */
   const num = String(S.whatsapp?.numero || "").replace(/\D/g, "");
   const linkWhats = `https://wa.me/${num}?text=${encodeURIComponent(S.whatsapp?.mensagem || "")}`;
   if (num) document.querySelectorAll("[data-whats], .whats").forEach((a) => (a.href = linkWhats));
-
-  /* ── Rolagem que toca o vídeo ── */
-  const cine = document.querySelector(".cine");
-  const canvas = cine?.querySelector(".cine-canvas");
-  if (canvas && S.frames?.total) {
-    const ctx = canvas.getContext("2d");
-    const total = S.frames.total;
-    const padrao = celular ? S.frames.mobile : S.frames.desktop;
-    const quadros = new Array(total);
-    const momentos = [...cine.querySelectorAll(".momento")];
-    const hud = cine.querySelector(".hud");
-    const cena = cine.querySelector(".hud-cena b");
-    const cortes = S.cortes || [];
-    let atual = 0, desenhado = -1;
-
-    const pronto = (i) => quadros[i]?.complete && quadros[i].naturalWidth;
-    const maisProximo = (i) => {
-      for (let d = 0; d < total; d++) {
-        if (pronto(i - d)) return i - d;
-        if (pronto(i + d)) return i + d;
-      }
-      return -1;
-    };
-    function desenhar(i, forcar) {
-      const j = maisProximo(i);
-      if (j < 0 || (j === desenhado && !forcar)) return;
-      const img = quadros[j];
-      const escala = Math.max(canvas.width / img.naturalWidth, canvas.height / img.naturalHeight);
-      const w = img.naturalWidth * escala, h = img.naturalHeight * escala;
-      ctx.drawImage(img, (canvas.width - w) / 2, (canvas.height - h) / 2, w, h);
-      desenhado = j;
-    }
-    const carregar = (i) => {
-      if (quadros[i]) return;
-      const img = new Image();
-      img.onload = () => { if (Math.round(atual) === i || desenhado === -1) desenhar(i, true); };
-      img.src = padrao.replace("{n}", String(i + 1).padStart(4, "0"));
-      quadros[i] = img;
-    };
-
-    carregar(0);
-    if (!reduzir) {
-      // passadas 1/8, 1/4, 1/2, todas: cobre o filme inteiro cedo
-      const fila = new Set();
-      for (const passo of [8, 4, 2, 1]) for (let i = 0; i < total; i += passo) fila.add(i);
-      const lista = [...fila];
-      let k = 0;
-      const lote = () => { for (let n = 0; n < 6 && k < lista.length; n++) carregar(lista[k++]); if (k < lista.length) setTimeout(lote, 40); };
-      lote();
-    }
-
-    const momentoEm = (p) => {
-      for (const m of momentos) {
-        const de = +m.dataset.de, ate = +m.dataset.ate;
-        m.classList.toggle("ativo", p >= de && (p < ate || ate >= 1));
-      }
-      hud.style.setProperty("--p", p);
-      cena.textContent = String(1 + cortes.filter((c) => p >= c).length).padStart(2, "0");
-    };
-    const progresso = () => limitar(-cine.getBoundingClientRect().top / (cine.offsetHeight - innerHeight || 1));
-    const ajustar = () => {
-      const dpr = Math.min(devicePixelRatio || 1, 2);
-      canvas.width = Math.round(canvas.clientWidth * dpr);
-      canvas.height = Math.round(canvas.clientHeight * dpr);
-      desenhar(Math.round(atual), true);
-    };
-    const quadro = () => {
-      const alvo = progresso() * (total - 1);
-      atual += (alvo - atual) * 0.18;
-      if (Math.abs(alvo - atual) < 0.05) atual = alvo;
-      desenhar(Math.round(atual));
-      momentoEm(atual / (total - 1));
-      requestAnimationFrame(quadro);
-    };
-    addEventListener("resize", ajustar);
-    ajustar();
-    if (reduzir) momentoEm(0);
-    else requestAnimationFrame(quadro);
-  }
 
   /* ── Barra de progresso, topo e linha do tempo ── */
   const topo = document.querySelector(".topo");

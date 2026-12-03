@@ -11,13 +11,4 @@ window.SITE = {
     web3formsChave: "",
     assunto: "Novo contato pelo site da Angulum",
   },
-
-  // pontos do progresso em que o vídeo troca de cena (0 a 1)
-  cortes: [0.26, 0.50, 0.74],
-
-  frames: {
-    total: 160,
-    desktop: "assets/frames/desktop/f_{n}.webp",
-    mobile: "assets/frames/mobile/f_{n}.webp",
-  },
 };
